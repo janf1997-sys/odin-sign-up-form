@@ -75,4 +75,4 @@ odin-sign-up-form/
 ## 📄 License
 
 - Code: [MIT License](https://opensource.org/licenses/MIT)
-- Fonts: Distributed under the [SIL Open Font License (OFL)](http://scripts.sil.org/OFL
+- Fonts: Distributed under the [SIL Open Font License (OFL)](http://scripts.sil.org/OFL)
